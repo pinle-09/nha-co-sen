@@ -56,6 +56,7 @@ public class ReviewService {
     public Review updateReviewReply(String reviewId,UpdateReviewReplyRequest request){
         Review review = getReviewById(reviewId);
         review.setSitterReply(request.getSitterReply());
+        review.setSitterRepliedAt(Instant.now());
         review.setSitterUpdatedAt(Instant.now());
         return reviewRepository.save(review);
     }

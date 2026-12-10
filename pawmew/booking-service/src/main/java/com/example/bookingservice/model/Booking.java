@@ -106,6 +106,4 @@ public class Booking {
     @OneToMany(mappedBy = "booking",cascade = CascadeType.ALL,orphanRemoval = true)
     private List<BookingDetail> details=new ArrayList<>();
 
-    public String getUserId() {
-    }
 }
