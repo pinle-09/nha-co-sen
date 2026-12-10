@@ -1,0 +1,33 @@
+# Documentation (excluded as requested)
+docs/
+
+# IDE & Editor
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build outputs
+target/
+node_modules/
+.next/
+out/
+build/
+dist/
+
+# Environment files
+.env
+.env*.local
+.env.*
+
+# Graphify knowledge graph outputs
+graphify-out/
+.graphify/
+
+# Local AI agent rules/config
+.agents/

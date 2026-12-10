@@ -1,0 +1,7 @@
+package com.example.indentitypetservice.model.user_and_pet.enums;
+
+public enum UserRole {
+    CUSTOMER,
+    PET_SITTER,
+    ADMIN
+}
