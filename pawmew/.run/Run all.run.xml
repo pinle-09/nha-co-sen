@@ -1,0 +1,11 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Run all" type="CompoundRunConfigurationType">
+    <toRun name="booking" type="Application" />
+    <toRun name="discovery" type="Application" />
+    <toRun name="gateway" type="Application" />
+    <toRun name="identity" type="Application" />
+    <toRun name="notification" type="Application" />
+    <toRun name="payment" type="Application" />
+    <method v="2" />
+  </configuration>
+</component>
