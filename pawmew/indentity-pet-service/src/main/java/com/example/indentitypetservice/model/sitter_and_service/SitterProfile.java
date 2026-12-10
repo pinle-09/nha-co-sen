@@ -14,6 +14,7 @@ import org.hibernate.annotations.JdbcTypeCode;
 import org.hibernate.type.SqlTypes;
 
 import java.math.BigDecimal;
+import java.time.Instant;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.UUID;
@@ -83,6 +84,12 @@ public class SitterProfile {
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "kyc_reviewed_by")
     private User kycReviewedBy;
+
+    @Column(name = "kyc_reviewed_at", columnDefinition = "timestamp with time zone")
+    private Instant kycReviewedAt;
+
+    @Column(name = "kyc_rejection_reason", columnDefinition = "text")
+    private String kycRejectionReason;
 
     @Column(name = "is_accepting_bookings", nullable = false)
     @ColumnDefault("true")

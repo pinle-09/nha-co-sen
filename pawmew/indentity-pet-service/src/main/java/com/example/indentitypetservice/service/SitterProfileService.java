@@ -87,6 +87,8 @@ public class SitterProfileService {
         if (documentsChanged) {
             profile.setKycStatus(KycStatus.DRAFT);
             profile.setKycReviewedBy(null);
+            profile.setKycReviewedAt(null);
+            profile.setKycRejectionReason(null);
         }
         return sitterProfileMapper.toPrivateResponse(sitterProfileRepository.saveAndFlush(profile));
     }

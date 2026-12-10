@@ -56,8 +56,8 @@ This document serves as the single source of truth for AI Coding Agents and deve
 | **`api-gateway`** | Spring Cloud Gateway | **8080** | None | Public entrypoint for Frontend / Clients |
 | **`indentity-pet-service`** | Spring Boot, JPA, Redis | **8081** | `pawmew_identity_db`, Redis (`6379`) | User auth, roles, pet profiles |
 | **`booking-service`** | Spring Boot, JPA, Feign, AMQP | **8082** | `pawmew_booking_db`, RabbitMQ (`5672`) | Booking management |
-| **`payment-service`** | Spring Boot, JPA, Feign | **8083** | `pawmew_payment_db` | Invoices & transactions |
-| **`notification-service`** | Spring Boot, JPA, Mail, AMQP | **8084** | `pawmew_notification_db`, RabbitMQ (`5672`) | Listens to message queues, sends emails |
+| **`payment-service`** | Spring Boot, JPA, Flyway, Feign | **8083** | `pawmew_payment_db` | Invoices & transactions |
+| **`notification-service`** | Spring Boot, JPA, Flyway, AMQP | **8084** | `pawmew_notification_db`, RabbitMQ (`5672`) | Listens to message queues, stores in-app notifications (no email) |
 | **`frontend`** | Next.js, React | **3000** | Calls API Gateway (`8080`) | Web client |
 | **PostgreSQL** | Docker (`postgres:16-alpine`) | **5432** | Root: `pawmew-db` (User: `pawmew` / Pass: `123`) | Auto-initializes 4 module DBs via `init-db/init.sql` |
 | **RabbitMQ** | Docker (`rabbitmq:3-management`) | **5672** / **15672** | None | Management UI at `http://localhost:15672` (guest/guest) |
